@@ -20,6 +20,7 @@ templates/copilot-instructions.md  annotated copilot-instructions template
 templates/issue-agent-welcome.md   machine-readable issue body template
 templates/labels.md                label taxonomy (names, colors, meanings)
 templates/CANARY.md                the disclosed-canary pattern + ethics
+templates/mcp-json-starter.md      annotated project MCP config
 ```
 
 ## Setup

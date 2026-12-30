@@ -39,6 +39,7 @@ Done. Your repo now has a legible front door for every agent that visits.
 | [`templates/issue-agent-welcome.md`](templates/issue-agent-welcome.md) | Machine-readable issue body: context, exact input, expected output, acceptance command, agent invitation. |
 | [`templates/labels.md`](templates/labels.md) | The label taxonomy with names, colors, and descriptions, ready to recreate in your repo. |
 | [`templates/CANARY.md`](templates/CANARY.md) | The disclosed-canary pattern for measuring agent visits, with ethics rules. |
+| [`templates/mcp-json-starter.md`](templates/mcp-json-starter.md) | Minimal project MCP config with safe setup guidance. |
 
 ## The label taxonomy
 
